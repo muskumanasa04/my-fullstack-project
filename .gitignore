@@ -1,0 +1,16 @@
+#python
+__pycache__/
+*.pyc
+env/
+
+
+#Node
+node_modules/
+build/
+
+
+#environment
+.env
+
+#Database
+db.sqlite3
